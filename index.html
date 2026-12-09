@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132426">
+  <meta name="description" content="wufansaber 的光学软件和工程项目，包括 Optiwork、WaferScope、BeamBench、镜头设计、自动对焦和光学仿真。">
+  <title>软件与项目 · wufansaber</title>
+  <link rel="canonical" href="https://wufansaber.github.io/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#software">跳到软件目录</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">wufansaber</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#software">软件</a>
+        <a href="#projects">工程项目</a>
+        <a href="https://github.com/wufansaber">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div>
+          <h1 id="hero-title">光学软件<span>与工程项目</span></h1>
+          <p>我开发用于镜头设计、光束传播和晶圆成像的工具，也记录从光学模型到工程验证的过程。</p>
+          <a class="primary" href="#software">浏览软件 <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-visual">
+          <a href="#optiwork" aria-label="查看 Optiwork"><img src="assets/optiwork-ui.webp" alt="Optiwork 镜头工作台，显示光学结构、面数据与分析工具" fetchpriority="high" decoding="async"></a>
+          <figcaption>Optiwork 顺序光学设计工作台</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="wrap main-content">
+      <section class="catalog" id="software" aria-labelledby="software-title">
+        <div class="section-head">
+          <h2 id="software-title">软件与工具</h2>
+          <p>查看软件界面、主要功能和下载方式。</p>
+        </div>
+        <div class="cards">
+
+          <article class="card" id="optiwork">
+            <a class="preview" href="assets/optiwork-ui.webp" aria-label="查看大图：Optiwork 镜头工作台，显示光学结构、面数据与分析工具"><img src="assets/optiwork-ui.webp" alt="Optiwork 镜头工作台，显示光学结构、面数据与分析工具" loading="lazy" decoding="async"><span class="image-type">软件界面</span></a>
+            <div class="card-content">
+              <p class="meta">Windows · 顺序光学设计</p>
+              <h3>Optiwork</h3>
+              <p class="description">打开 Zemax 处方、追迹实光线、检查像差并优化镜头。适合把初始结构、像质对照和制造约束放在同一工作台里。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/optiwork-releases/releases/latest" aria-label="Optiwork：下载 Windows 版">下载 Windows 版 <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/wufansaber/optiwork-releases" aria-label="Optiwork：GitHub 项目页">项目页 <span aria-hidden="true">↗</span></a>
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>支持点列图、FFT / Huygens MTF、评价函数和 Python 接口。Huygens MTF 支持离线 CPU 和 OpenCL GPU。</p>
+                <figure class="extra-image"><a href="assets/optiwork-analysis.webp" aria-label="查看大图：Optiwork 的像差与光斑分析视图"><img src="assets/optiwork-analysis.webp" alt="Optiwork 的像差与光斑分析视图" loading="lazy" decoding="async"></a><figcaption>Optiwork 的像差与光斑分析视图</figcaption></figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="waferscope">
+            <a class="preview" href="assets/waferscope-ui.webp" aria-label="查看大图：WaferScope 公开手册中的三通道像面分析界面"><img src="assets/waferscope-ui.webp" alt="WaferScope 公开手册中的三通道像面分析界面" loading="lazy" decoding="async"><span class="image-type">软件界面</span></a>
+            <div class="card-content">
+              <p class="meta">Windows · 散射与成像</p>
+              <h3>WaferScope</h3>
+              <p class="description">模拟晶圆表面颗粒和膜层的散射，查看远场、像面及相机读出，比较收集孔径和探测条件对信号的影响。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/waferscope-releases/releases/latest" aria-label="WaferScope：下载 Windows 版">下载 Windows 版 <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/wufansaber/waferscope-releases" aria-label="WaferScope：GitHub 项目页">项目页 <span aria-hidden="true">↗</span></a>
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>可配置偏振、入射角、多成像通道以及量子效率、读出噪声等相机参数。</p>
+                <figure class="extra-image"><a href="assets/waferscope-result.webp" aria-label="查看大图：晶圆颗粒散射的远场与两组独立成像通道"><img src="assets/waferscope-result.webp" alt="晶圆颗粒散射的远场与两组独立成像通道" loading="lazy" decoding="async"></a><figcaption>晶圆颗粒散射的远场与两组独立成像通道</figcaption></figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="beambench">
+            <a class="preview" href="assets/beambench-ui.webp" aria-label="查看大图：BeamBench 公开手册中的 355 nm 光路、辐照度和光斑剖面"><img src="assets/beambench-ui.webp" alt="BeamBench 公开手册中的 355 nm 光路、辐照度和光斑剖面" loading="lazy" decoding="async"><span class="image-type">软件界面</span></a>
+            <div class="card-content">
+              <p class="meta">Windows 测试版 · 三维光路</p>
+              <h3>BeamBench</h3>
+              <p class="description">从元件库搭建三维光路，在同一项目中查看光线、光斑和辐照度，并用 JavaScript 自动运行扫描。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/BeamBench-Downloads/releases/tag/v0.1.2" aria-label="BeamBench：下载测试版">下载测试版 <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/wufansaber/BeamBench-Downloads" aria-label="BeamBench：GitHub 项目页">项目页 <span aria-hidden="true">↗</span></a>
+              </div>
+              <details class="card-details">
+                <summary>查看详情</summary>
+                <p>支持原始元件文件和自定义参数导入，测试版附带 355 nm 线照明示例。</p>
+
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="optical-simulation">
+            <a class="preview" href="assets/optical-sim-ui.webp" aria-label="查看大图：高斯光束传播工具导出的 355 nm 工件面二维光强"><img src="assets/optical-sim-ui.webp" alt="高斯光束传播工具导出的 355 nm 工件面二维光强" loading="lazy" decoding="async"><span class="image-type">仿真结果</span></a>
+            <div class="card-content">
+              <p class="meta">Windows · Optical Simulation</p>
+              <h3>高斯光束传播</h3>
+              <p class="description">用独立的 X/Y 复数 q 参数和 ABCD 矩阵，分析透镜布置、束腰、发散角和工件面光斑。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/optical-simulation/releases/latest" aria-label="高斯光束传播：下载 Windows 版">下载 Windows 版 <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/wufansaber/optical-simulation" aria-label="高斯光束传播：GitHub 项目页">项目页 <span aria-hidden="true">↗</span></a>
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>交互查看强度截面、双轴包络和光线轨迹，支持透镜 CSV 导入导出，以及 PNG 和 NPZ 结果保存。</p>
+                <figure class="extra-image"><a href="assets/optical-layout.webp" aria-label="查看大图：高斯光束照明系统的三维工程预布局"><img src="assets/optical-layout.webp" alt="高斯光束照明系统的三维工程预布局" loading="lazy" decoding="async"></a><figcaption>高斯光束照明系统的三维工程预布局</figcaption></figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="pumaui">
+            <a class="preview" href="assets/pumaui.webp" aria-label="查看大图：晶圆检测模拟器的实际 Qt 窗口"><img src="assets/pumaui.webp" alt="晶圆检测模拟器的实际 Qt 窗口" loading="lazy" decoding="async"><span class="image-type">软件界面</span></a>
+            <div class="card-content">
+              <p class="meta">Python / Qt · pumaUI</p>
+              <h3>晶圆检测流程模拟器</h3>
+              <p class="description">用本地模拟数据演示晶圆检测机台的操作流程，覆盖配方设置、晶圆操作、批次运行和结果复核。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/pumaUI" aria-label="晶圆检测流程模拟器：查看源码">查看源码 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>查看详情</summary>
+                <p>界面把晶圆图、缺陷属性表和图像视图串联起来，适合流程演示与界面验证。</p>
+
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="standalone-optics">
+            <a class="preview" href="assets/standalone-optics.webp" aria-label="查看大图：Standalone Optics 玻璃组合搜索示例的收敛图"><img src="assets/standalone-optics.webp" alt="Standalone Optics 玻璃组合搜索示例的收敛图" loading="lazy" decoding="async"><span class="image-type">计算结果</span></a>
+            <div class="card-content">
+              <p class="meta">Python / Codex · 光学计算工具</p>
+              <h3>Standalone Optics</h3>
+              <p class="description">从项目规格建立顺序光学结构，进行实光线追迹、波前和几何像差分析，并按制造与装配约束优化。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/standalone-optics" aria-label="Standalone Optics：查看源码">查看源码 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>查看详情</summary>
+                <p>项目附独立求解和处方复核示例，包含波前、点列、Huygens MTF 和玻璃组合搜索。</p>
+
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="bost">
+            <a class="preview" href="assets/bost-ui.webp" aria-label="查看大图：bost_ui 实际 Qt 界面中的对焦、扫描与振动测试入口"><img src="assets/bost-ui.webp" alt="bost_ui 实际 Qt 界面中的对焦、扫描与振动测试入口" loading="lazy" decoding="async"><span class="image-type">软件界面</span></a>
+            <div class="card-content">
+              <p class="meta">Python / Qt · bost_ui</p>
+              <h3>显微对焦测试界面</h3>
+              <p class="description">把显微对焦与位移测试集中在一个操作界面，提供对焦信号、偏移、静态测试、区域振动和全局扫描等入口。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/bost_ui" aria-label="显微对焦测试界面：查看源码">查看源码 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>查看详情</summary>
+                <p>公开仓库保留 Qt 界面和测试脚本，便于查看各项测试的参数和交互。</p>
+
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="catalog" id="projects" aria-labelledby="projects-title">
+        <div class="section-head">
+          <h2 id="projects-title">工程项目</h2>
+          <p>光学设计、成像仿真和工程复验案例。</p>
+        </div>
+        <div class="cards" >
+
+          <article class="card" id="ai-zemax">
+            <a class="preview" href="assets/ai-zemax-layout.webp" aria-label="查看大图：AI + Zemax 方法案例的 UV355 光路与透镜分组"><img src="assets/ai-zemax-layout.webp" alt="AI + Zemax 方法案例的 UV355 光路与透镜分组" loading="lazy" decoding="async"><span class="image-type">设计结果</span></a>
+            <div class="card-content">
+              <p class="meta">ZOS-API · 约束优化</p>
+              <h3>AI + Zemax 光学设计</h3>
+              <p class="description">把 AI 候选结构筛选、OpticStudio 的 ZOS-API 计算、确定性约束检查和结果复核串成可重复的工作流程。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/ai-zemax-optical-design" aria-label="AI + Zemax 光学设计：查看案例">查看案例 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>仓库展示 UV355 物镜的方法案例，并提供可运行的合成镜头示例供上手。</p>
+                <figure class="extra-image"><a href="assets/ai-zemax-mtf.webp" aria-label="查看大图：UV355 案例的多色 MTF 图"><img src="assets/ai-zemax-mtf.webp" alt="UV355 案例的多色 MTF 图" loading="lazy" decoding="async"></a><figcaption>UV355 案例的多色 MTF 图</figcaption></figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="objective-lens">
+            <a class="preview" href="assets/objective-layout.webp" aria-label="查看大图：UV355 物镜 5 mm 版本光路与镜组"><img src="assets/objective-layout.webp" alt="UV355 物镜 5 mm 版本光路与镜组" loading="lazy" decoding="async"><span class="image-type">设计结果</span></a>
+            <div class="card-content">
+              <p class="meta">镜头设计 · 5 mm 视场</p>
+              <h3>UV355 显微物镜</h3>
+              <p class="description">设计物方全视场 5 mm、NA 0.60、名义倍率 −10× 的 UV355 物镜。最终结构为 13 片镜片，并纳入镜片与隔圈几何检查。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/objective-lens" aria-label="UV355 显微物镜：查看处方与报告">查看处方与报告 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>公开仓库提供 Zemax 处方及对应的点列、波前、场曲和实体剖面。</p>
+                <figure class="extra-image"><a href="assets/objective-spots.webp" aria-label="查看大图：UV355 物镜点列图与横向光线扇形图"><img src="assets/objective-spots.webp" alt="UV355 物镜点列图与横向光线扇形图" loading="lazy" decoding="async"></a><figcaption>UV355 物镜点列图与横向光线扇形图</figcaption></figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="fourier">
+            <a class="preview" href="assets/fourier-comparison.webp" aria-label="查看大图：傅里叶滤波前后的同尺度强度对比"><img src="assets/fourier-comparison.webp" alt="傅里叶滤波前后的同尺度强度对比" loading="lazy" decoding="async"><span class="image-type">仿真结果</span></a>
+            <div class="card-content">
+              <p class="meta">空间频率 · 周期背景抑制</p>
+              <h3>显微系统傅里叶滤波</h3>
+              <p class="description">在显微系统的傅里叶面布置双层交错锯齿挡杆，对齐周期背景的频谱峰，研究背景抑制与目标保真度之间的取舍。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/Fourier" aria-label="显微系统傅里叶滤波：查看工程方案">查看工程方案 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>采用同一强度尺度比较滤波前后结果，并记录挡杆布置、振铃与 TDI 积分方向的影响。</p>
+                <figure class="extra-image"><a href="assets/fourier-spectrum.webp" aria-label="查看大图：傅里叶平面频谱、掩模与滤波结果"><img src="assets/fourier-spectrum.webp" alt="傅里叶平面频谱、掩模与滤波结果" loading="lazy" decoding="async"></a><figcaption>傅里叶平面频谱、掩模与滤波结果</figcaption></figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="afs">
+            <a class="preview" href="assets/afs-response.webp" aria-label="查看大图：AFS 的 Focus、Normal 和归一化对焦信号响应"><img src="assets/afs-response.webp" alt="AFS 的 Focus、Normal 和归一化对焦信号响应" loading="lazy" decoding="async"><span class="image-type">仿真结果</span></a>
+            <div class="card-content">
+              <p class="meta">AFS · 信号与闭环</p>
+              <h3>显微自动对焦</h3>
+              <p class="description">从双侧照明和光栅投影建立一阶仿真，用 Focus 与 Normal 支路归一化信号估计离焦，并分析 Z 轴反馈。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/AFS" aria-label="显微自动对焦：查看模型与结果">查看模型与结果 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>通过静态 S 曲线观察零交叉，再用简化闭环研究跟踪响应。</p>
+                <figure class="extra-image"><a href="assets/afs-principle.webp" aria-label="查看大图：双通道自动对焦的原理级光线流程"><img src="assets/afs-principle.webp" alt="双通道自动对焦的原理级光线流程" loading="lazy" decoding="async"></a><figcaption>双通道自动对焦的原理级光线流程</figcaption></figure>
+                <a class="text-link related" href="https://github.com/wufansaber/Autofocus-for-microscope">早期显微自动对焦项目 <span aria-hidden="true">↗</span></a>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="laser">
+            <a class="preview" href="assets/laser-spot.webp" aria-label="查看大图：Zemax POP 计算的目标面二维光斑强度"><img src="assets/laser-spot.webp" alt="Zemax POP 计算的目标面二维光斑强度" loading="lazy" decoding="async"><span class="image-type">仿真结果</span></a>
+            <div class="card-content">
+              <p class="meta">MATLAB / Zemax POP · DOE</p>
+              <h3>355 nm 激光线光斑整形</h3>
+              <p class="description">用双面 DOE 完成 X 方向平顶整形，再由柱透镜压缩 Y 方向，在目标面形成窄线照明。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/laser_sim" aria-label="355 nm 激光线光斑整形：查看仿真交付">查看仿真交付 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>功能与图集</summary>
+                <p>分别报告原始相干点采样和按探测器空间响应平均后的均匀性，便于按同一口径比较方案。</p>
+                <figure class="extra-image"><a href="assets/laser-profile.webp" aria-label="查看大图：Zemax POP 中 X 方向线光斑的均匀性分析"><img src="assets/laser-profile.webp" alt="Zemax POP 中 X 方向线光斑的均匀性分析" loading="lazy" decoding="async"></a><figcaption>Zemax POP 中 X 方向线光斑的均匀性分析</figcaption></figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="problem-bank">
+            <a class="preview" href="assets/competition.webp" aria-label="查看大图：设计题库案例的 MTF 对比结果"><img src="assets/competition.webp" alt="设计题库案例的 MTF 对比结果" loading="lazy" decoding="async"><span class="image-type">复验结果</span></a>
+            <div class="card-content">
+              <p class="meta">Optiwork / Zemax / Optiland</p>
+              <h3>光学设计题库与竞赛复验</h3>
+              <p class="description">整理公开光学设计竞赛题，保留原始约束、可打开的处方和复验结果，便于追溯每题的起点与评价口径。</p>
+              <div class="actions">
+                <a class="primary" href="https://github.com/wufansaber/optical-design-problem-bank" aria-label="光学设计题库与竞赛复验：浏览题库">浏览题库 <span aria-hidden="true">↗</span></a>
+
+              </div>
+              <details class="card-details">
+                <summary>查看详情</summary>
+                <p>另一公开仓库收录 Optiland 竞赛的可执行笔记本，并记录 CPU 与 CUDA 验证。</p>
+
+                <a class="text-link related" href="https://github.com/wufansaber/optiland-competition-cases">Optiland 竞赛笔记本 <span aria-hidden="true">↗</span></a>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="https://github.com/wufansaber">wufansaber · GitHub <span aria-hidden="true">↗</span></a>
+      <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
