@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#132426">
-  <meta name="description" content="wufansaber 的光学软件和工程项目，包括 Optiwork、WaferScope、BeamBench、镜头设计、自动对焦和光学仿真。">
+  <meta name="description" content="wufansaber 的光学软件和工程项目，包括 Optiwork、WaferScope、BeamBench、EMVA 1288 相机噪声模型、镜头设计和光学仿真。">
   <title>软件与项目 · wufansaber</title>
   <link rel="canonical" href="https://wufansaber.github.io/">
   <link rel="stylesheet" href="styles.css">
@@ -128,6 +128,30 @@
                   </a>
                   <figcaption>倾斜入射相干高斯 LD 的仿真界面。</figcaption>
                 </figure>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="emva-1288">
+            <a class="preview" href="assets/emva-1288-workbench.webp" aria-label="查看荧光光谱工作台界面大图">
+              <img src="assets/emva-1288-workbench.webp" alt="荧光标记参数、光谱叠加、预测信噪比和单像素噪声方差占比" loading="lazy" decoding="async">
+              <span class="image-type">软件界面</span>
+            </a>
+            <div class="card-content">
+              <p class="meta">Windows x64 · EMVA 1288 相机噪声模型</p>
+              <h3>荧光光谱工作台</h3>
+              <p class="description">将照明、荧光标记、滤片和相机量子效率纳入同一个光子预算，预测荧光显微成像的单像素、ROI 信噪比与噪声组成。</p>
+              <details class="card-details">
+                <summary>噪声模型与界面</summary>
+                <p>线性相机模型参考 EMVA 1288 Release 4.0 Linear，计算光子散粒、暗电流、读出与量化噪声，并可计入暗信号不均匀性（DSNU）和光响应不均匀性（PRNU）。</p>
+                <p>工作台可按相机型号和读出模式导入兼容的 Excel 噪声报告，使用当前曝光对应的暗场方差。也可从线性 TIFF 或 PNG 框选背景，将背景和参考帧的不确定度纳入信噪比预算。</p>
+                <figure class="extra-image">
+                  <a href="assets/emva-1288-detector.webp" aria-label="查看相机噪声模型的探测配置大图">
+                    <img src="assets/emva-1288-detector.webp" alt="探测页展示合成相机噪声参数、系统增益、线性饱和输出与预测信噪比" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>探测页使用合成相机参数演示噪声报告、量子效率和背景设置。</figcaption>
+                </figure>
+                <a class="text-link related" href="https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf">EMVA 1288 Linear 标准手册 <span aria-hidden="true">↗</span></a>
               </details>
             </div>
           </article>
